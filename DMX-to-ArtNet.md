@@ -22,3 +22,6 @@ Konfiguration der config.json
 
 Stelle mit mc sicher, dass die Datei config.json für alle Benutzer les- und schreibbar ist. (Du kannst z. B. im Midnight Commander F9 → Datei → Rechte ändern auswählen.)
 
+
+
+Github Freddy7867
